@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Illustration of a red rock arch at sunset">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3a67"/>
+      <stop offset="0.55" stop-color="#e07a5f"/>
+      <stop offset="1" stop-color="#f2cc8f"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8553d"/>
+      <stop offset="1" stop-color="#8c2f1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+  <circle cx="660" cy="130" r="50" fill="#ffd166" opacity="0.9"/>
+  <path d="M0 300 L120 250 L200 280 L330 230 L460 275 L560 240 L680 285 L800 255 L800 450 L0 450 Z" fill="#a44a3f" opacity="0.6"/>
+  <path d="M250 450 L250 250 Q250 150 400 145 Q550 150 550 250 L550 450 L490 450 L490 270 Q490 210 400 208 Q310 210 310 270 L310 450 Z" fill="url(#rock)"/>
+  <path d="M0 370 Q200 340 400 365 T800 360 L800 450 L0 450 Z" fill="#6d2e1f"/>
+  <g fill="#2f4f3a">
+    <path d="M90 372 l10 -30 l10 30 z"/><path d="M700 368 l12 -36 l12 36 z"/><path d="M640 375 l8 -24 l8 24 z"/>
+  </g>
+  <g fill="#1d1d1d">
+    <circle cx="395" cy="398" r="5"/><rect x="391" y="403" width="8" height="18" rx="3"/>
+  </g>
+</svg>

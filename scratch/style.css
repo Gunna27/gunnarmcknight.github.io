@@ -1,0 +1,110 @@
+/* style.css - written from scratch for my hiking page (no Bootstrap) */
+
+/* 1. Page-wide styles: custom background color, font family, font color */
+body {
+  margin: 0;
+  background-color: #fdf6ec;           /* custom background color (sand) */
+  font-family: Georgia, "Times New Roman", serif;  /* font family */
+  color: #3d2c29;                      /* font color (dark brown) */
+  line-height: 1.6;
+}
+
+/* 2. Headings use a different font family and color */
+h1, h2, h3 {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  color: #8c2f1e;                      /* red-rock font color */
+}
+
+/* 3. Links */
+a { color: #1f6f78; font-weight: bold; }
+a:hover { color: #c8553d; }
+
+/* ---------- DIV #1: the header banner ---------- */
+#banner {
+  background-color: #8c2f1e;
+  color: #fdf6ec;
+  text-align: center;
+  padding: 40px 20px 30px;
+}
+#banner h1 { color: #ffd166; font-size: 2.6em; margin: 0 0 8px; }
+#banner p  { margin: 0; font-style: italic; }
+
+/* ---------- DIV #2: navigation bar ---------- */
+#navbar {
+  background-color: #3d2c29;
+  text-align: center;
+  padding: 12px;
+  position: sticky;
+  top: 0;
+}
+#navbar a {
+  color: #fdf6ec;
+  text-decoration: none;
+  margin: 0 14px;
+}
+#navbar a:hover { color: #ffd166; }
+
+/* ---------- DIV #3: main content column ---------- */
+#content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 24px 40px;
+}
+
+/* ---------- DIV #4: reusable "card" blocks for each section ---------- */
+.section-card {
+  background-color: #ffffff;
+  border-left: 6px solid #e07a5f;
+  border-radius: 8px;
+  padding: 18px 24px;
+  margin: 28px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Image */
+.hero-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+.caption { font-size: 0.9em; color: #7a5c55; text-align: center; }
+
+/* Lists */
+ol li { margin-bottom: 8px; }
+ol ul { list-style-type: square; color: #1f6f78; }
+
+/* Responsive YouTube video (16:9 box) */
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+.video-wrapper iframe {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border: 0;
+}
+
+/* Call-to-action button for the web app */
+.button {
+  display: inline-block;
+  background-color: #1f6f78;
+  color: #ffffff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.button:hover { background-color: #c8553d; color: #ffffff; }
+
+/* ---------- DIV #5: footer ---------- */
+#footer {
+  background-color: #3d2c29;
+  color: #fdf6ec;
+  text-align: center;
+  padding: 20px;
+}
+#footer a { color: #ffd166; }

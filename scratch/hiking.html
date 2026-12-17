@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hiking Utah's Mighty 5</title>
+  <!-- My own stylesheet, written from scratch -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- DIV 1: banner. id="top" is the target of the on-page anchor at the bottom -->
+  <div id="banner">
+    <a id="top"></a>
+    <h1>Hiking Utah's Mighty 5</h1>
+    <p>Red rock, slot canyons, and my favorite trails in southern Utah</p>
+  </div>
+
+  <!-- DIV 2: navigation (these are on-page anchors) -->
+  <div id="navbar">
+    <a href="#why">Why I hike</a>
+    <a href="#parks">The parks</a>
+    <a href="#video">Video</a>
+    <a href="#data">Data</a>
+    <a href="#game">Game</a>
+    <a href="../index.html">Professional site</a>
+  </div>
+
+  <!-- DIV 3: main content -->
+  <div id="content">
+
+    <div class="section-card" id="why">
+      <h2>Why I hike</h2>
+      <img class="hero-image" src="images/desert-arch.svg" alt="Illustration of a red rock arch at sunset with a hiker underneath">
+      <p class="caption">A sandstone arch at sunset, the kind of view that keeps me coming back.</p>
+      <p>
+        Utah has five national parks within a few hours' drive of BYU. Each one feels like a
+        different planet: hoodoos at Bryce, giant arches near Moab, and narrow canyons at Zion.
+        Hiking is how I unplug from homework and spend time with friends.
+      </p>
+    </div>
+
+    <div class="section-card" id="parks">
+      <h2>The Mighty 5 and my favorite trails</h2>
+      <!-- Ordered list with unordered lists nested inside it -->
+      <ol>
+        <li>Zion National Park
+          <ul>
+            <li>Angels Landing (permit required)</li>
+            <li>The Narrows</li>
+          </ul>
+        </li>
+        <li>Bryce Canyon National Park
+          <ul>
+            <li>Navajo Loop</li>
+            <li>Queen's Garden Trail</li>
+          </ul>
+        </li>
+        <li>Arches National Park
+          <ul>
+            <li>Delicate Arch</li>
+            <li>Devils Garden</li>
+          </ul>
+        </li>
+        <li>Canyonlands National Park
+          <ul>
+            <li>Mesa Arch</li>
+          </ul>
+        </li>
+        <li>Capitol Reef National Park
+          <ul>
+            <li>Hickman Bridge</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+
+    <div class="section-card" id="video">
+      <h2>See it for yourself</h2>
+      <p>This video tours all five parks. (Embedded videos only play once the site is hosted online.)</p>
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/PFn-XYwVteE"
+                title="Tour Utah National Parks: The Mighty 5 and beyond"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="section-card" id="data">
+      <h2>How busy are the national parks?</h2>
+      <p>
+        This interactive Tableau dashboard (by Alex McDaniel on Tableau Public) shows visits to the
+        most popular national parks over time. Zion is one of the top ten. Hover over the lines to explore.
+      </p>
+      <!-- Live, interactive Tableau Public embed -->
+      <div class='tableauPlaceholder' id='vizNationalParks' style='position: relative'>
+        <noscript>
+          <a href='https://public.tableau.com/app/profile/alex.mcdaniel/viz/NationalParksVisitation_17001480862160/VisitorstotheNationalParks'>Open the Tableau dashboard</a>
+        </noscript>
+        <object class='tableauViz' style='display:none;'>
+          <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+          <param name='embed_code_version' value='3' />
+          <param name='site_root' value='' />
+          <param name='name' value='NationalParksVisitation_17001480862160&#47;VisitorstotheNationalParks' />
+          <param name='tabs' value='no' />
+          <param name='toolbar' value='yes' />
+          <param name='animate_transition' value='yes' />
+          <param name='display_static_image' value='yes' />
+          <param name='display_spinner' value='yes' />
+          <param name='display_overlay' value='yes' />
+          <param name='display_count' value='yes' />
+          <param name='language' value='en-US' />
+        </object>
+      </div>
+      <script type='text/javascript'>
+        var divElement = document.getElementById('vizNationalParks');
+        var vizElement = divElement.getElementsByTagName('object')[0];
+        vizElement.style.width = '100%';
+        vizElement.style.height = '900px';
+        var scriptElement = document.createElement('script');
+        scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+        vizElement.parentNode.insertBefore(scriptElement, vizElement);
+      </script>
+    </div>
+
+    <div class="section-card" id="game">
+      <h2>Play my trail game</h2>
+      <p>
+        I built a small game with help from AI: <strong>Trailhead</strong>, a Wordle-style puzzle where
+        every answer is an outdoor or Utah word. Can you guess it in six tries?
+      </p>
+      <a class="button" href="trailhead.html">Play Trailhead &rarr;</a>
+    </div>
+
+    <p style="text-align:center;"><a href="#top">&uarr; Back to top</a></p>
+  </div>
+
+  <!-- DIV 4: footer with navigation back to the professional pages -->
+  <div id="footer">
+    <p>
+      <a href="../index.html">Home</a> &middot;
+      <a href="../resume.html">Résumé</a> &middot;
+      <a href="trailhead.html">Trailhead game</a>
+    </p>
+    <p>&copy; 2026 Gunnar McKnight</p>
+  </div>
+
+</body>
+</html>

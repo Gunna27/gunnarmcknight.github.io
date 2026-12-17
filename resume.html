@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Résumé | Gunnar McKnight</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/flatly/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <style>
+    .resume-section h2 { border-bottom: 3px solid #18bc9c; padding-bottom: .4rem; margin-bottom: 1.5rem; }
+    .entry { margin-bottom: 1.5rem; }
+    .entry .date { color: #7b8a8b; font-weight: 600; white-space: nowrap; }
+    .skill-badge { font-size: .95rem; margin: 0 .4rem .5rem 0; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Gunnar McKnight</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="resume.html">Résumé</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-5" style="max-width: 900px;">
+    <div class="text-center mb-5">
+      <h1 class="fw-bold">Gunnar McKnight</h1>
+      <p class="lead text-muted mb-0">Provo, Utah &middot; Business / Information Systems student</p>
+    </div>
+
+    <!--
+      EDIT ME: Everything in [square brackets] is a placeholder.
+      Replace it with your real information before you submit.
+    -->
+
+    <section id="education" class="resume-section mb-5">
+      <h2><i class="bi bi-mortarboard"></i> Education</h2>
+      <div class="entry d-flex justify-content-between flex-wrap">
+        <div>
+          <h5 class="mb-1">Brigham Young University, Marriott School of Business</h5>
+          <p class="mb-1">[Your major], [B.S.] &middot; GPA: [x.xx]</p>
+          <p class="mb-0 text-muted">Relevant coursework: IS 201 (Introduction to Information Systems), [another course], [another course]</p>
+        </div>
+        <span class="date">Expected [Month Year]</span>
+      </div>
+      <div class="entry d-flex justify-content-between flex-wrap">
+        <div>
+          <h5 class="mb-1">[Your high school]</h5>
+          <p class="mb-0">[City, State] &middot; [Honor or GPA, optional]</p>
+        </div>
+        <span class="date">[Year]</span>
+      </div>
+    </section>
+
+    <section id="experience" class="resume-section mb-5">
+      <h2><i class="bi bi-briefcase"></i> Experience</h2>
+      <div class="entry">
+        <div class="d-flex justify-content-between flex-wrap">
+          <h5 class="mb-1">[Job title] &mdash; [Company]</h5>
+          <span class="date">[Month Year] &ndash; Present</span>
+        </div>
+        <ul>
+          <li>[What you did, starting with an action verb, with a number if possible, e.g. "Trained 5 new employees..."]</li>
+          <li>[Another accomplishment]</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="d-flex justify-content-between flex-wrap">
+          <h5 class="mb-1">[Job title / volunteer or service role] &mdash; [Organization]</h5>
+          <span class="date">[Month Year] &ndash; [Month Year]</span>
+        </div>
+        <ul>
+          <li>[Accomplishment]</li>
+          <li>[Accomplishment]</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="resume-section mb-5">
+      <h2><i class="bi bi-kanban"></i> Projects</h2>
+      <div class="entry">
+        <h5 class="mb-1">LinkedIn Data Automation (IS 201)</h5>
+        <p class="mb-0">Wrote VBA macros using loops, conditionals, and worksheet navigation to clean and summarize a LinkedIn connections dataset, and designed a relational database for the same data.</p>
+      </div>
+      <div class="entry">
+        <h5 class="mb-1">Optimization &amp; Statistics Models (IS 201)</h5>
+        <p class="mb-0">Built Excel Solver models to find optimal business decisions under constraints, and ran statistical analyses to support recommendations.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="resume-section mb-5">
+      <h2><i class="bi bi-tools"></i> Skills</h2>
+      <p class="fw-semibold mb-2">Technical</p>
+      <div class="mb-3">
+        <span class="badge bg-primary skill-badge">Microsoft Excel</span>
+        <span class="badge bg-primary skill-badge">VBA</span>
+        <span class="badge bg-primary skill-badge">Excel Solver</span>
+        <span class="badge bg-primary skill-badge">Relational databases</span>
+        <span class="badge bg-primary skill-badge">Statistics</span>
+        <span class="badge bg-primary skill-badge">HTML &amp; CSS</span>
+        <span class="badge bg-primary skill-badge">Tableau</span>
+      </div>
+      <p class="fw-semibold mb-2">Other</p>
+      <div>
+        <span class="badge bg-secondary skill-badge">[Language, e.g. Spanish (fluent)]</span>
+        <span class="badge bg-secondary skill-badge">[Soft skill]</span>
+        <span class="badge bg-secondary skill-badge">[Soft skill]</span>
+      </div>
+    </section>
+
+    <section class="resume-section">
+      <h2><i class="bi bi-award"></i> Awards &amp; Honors</h2>
+      <ul>
+        <li>[Scholarship, Dean's List, Eagle Scout, etc.] &mdash; [Year]</li>
+        <li>[Another honor] &mdash; [Year]</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="bg-primary text-white py-4 text-center">
+    <a href="index.html" class="text-white">Back to home</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
